@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Codemy - Online Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b5cff, #0a4bd8);
+    color: #fff;
+    padding: 30px 60px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.nav-actions button {
+    margin-left: 10px;
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.btn-primary {
+    background: #ff9f0a;
+    color: #fff;
+}
+
+/* Hero Content */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.hero-left {
+    width: 55%;
+}
+
+.badge {
+    display: inline-block;
+    background: #1cc8ff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-left h1 span {
+    color: #ffb703;
+}
+
+.hero-left p {
+    opacity: 0.9;
+    max-width: 450px;
+}
+
+/* Search */
+.search-box {
+    margin-top: 30px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box select,
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+
+.search-box button {
+    background: #0b5cff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+/* Cards */
+.info-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #fff;
+    color: #000;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    width: 140px;
+}
+
+.card.active {
+    background: #0b5cff;
+    color: #fff;
+}
+
+/* Right Section */
+.hero-right {
+    position: relative;
+}
+
+.hero-right img {
+    width: 420px;
+}
+
+.floating-badge {
+    position: absolute;
+    bottom: 50px;
+    left: -50px;
+    background: #fff;
+    color: #000;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+.courses {
+  padding: 80px;
+  background: #fff;
+}
+
+.courses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.courses-header h2 {
+  font-size: 36px;
+}
+
+.courses-header span {
+  color: #ff9800;
+}
+
+.btn {
+  background: #0b5cff;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 20px;
+}
+
+.tag {
+  background: #eaf1ff;
+  color: #0b5cff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.price {
+  float: right;
+  font-weight: bold;
+}
+
+.free {
+  color: #0b5cff;
+}
+
+.course-content h3 {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.author img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  padding: 90px;
+  background: #0b5cff;
+  color: #fff;
+  border-radius: 30px 30px 0 0;
+}
+
+.about-container {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-images {
+  position: relative;
+}
+
+.main-img {
+  width: 320px;
+  border-radius: 18px;
+}
+
+.small-img {
+  position: absolute;
+  bottom: -30px;
+  right: -40px;
+  width: 180px;
+  border-radius: 16px;
+}
+
+.student-badge {
+  position: absolute;
+  top: 20px;
+  right: -40px;
+  background: #1cc8ff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.about-content span {
+  color: #ffb703;
+}
+
+.about-content ul {
+  margin: 20px 0;
+  list-style: none;
+}
+
+.about-content li {
+  margin-bottom: 10px;
+}
+
+.about-footer {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.orange {
+  background: #ff9800;
+}
+
+.ceo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ceo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+.instructor-section {
+  padding: 90px 0;
+  background: #fff;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* HEADER */
+.section-header {
+  text-align: center;
+  max-width: 650px;
+  margin: auto;
+}
+
+.section-header .tag {
+  color: #0b5cff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.section-header h2 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #0a2540;
+}
+
+.section-header h2 span {
+  color: #ff9800;
+  position: relative;
+}
+
+.section-header p {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* GRID */
+.instructor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 60px;
+}
+
+/* CARD */
+.instructor-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.img-box {
+  position: relative;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.img-box img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Background Variants */
+.yellow { background: #ffc107; }
+.gray   { background: #e5e7eb; }
+.purple { background: #b39ddb; }
+
+/* Share Icon */
+.share {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: #fff;
+  color: #0b5cff;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* TEXT */
+.instructor-card h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #0a2540;
+}
+
+.instructor-card small {
+  color: #6b7280;
+}
+
+/* BOTTOM BAR */
+.bottom-bar {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrows button {
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  padding: 10px 14px;
+  border-radius: 50%;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.btn {
+  background: #0b5cff;
+  color: #fff;
+  padding: 14px 26px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+.categories {
+  background: linear-gradient(135deg, #041b3d, #052c6d);
+  color: #fff;
+  padding: 90px;
+}
+
+.cat-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.cat-left {
+  max-width: 420px;
+}
+
+.cat-left h2 {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.cat-left span {
+  color: #ff9800;
+}
+
+.cat-right {
+  display: grid;
+  grid-template-columns: repeat(2, 220px);
+  gap: 20px;
+}
+
+.cat-box {
+  background: rgba(255,255,255,0.08);
+  padding: 22px;
+  border-radius: 14px;
+}
+
+/* ===== PROMO ===== */
+.promo {
+  padding: 60px 90px;
+  background: #fff;
+}
+
+.promo-container {
+  display: flex;
+  gap: 40px;
+}
+
+.promo-card {
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.promo-card img {
+  width: 45%;
+  object-fit: cover;
+}
+
+.orange {
+  background: linear-gradient(135deg, #ff7a00, #ff9800);
+  color: #fff;
+}
+
+.purple {
+  background: linear-gradient(135deg, #5a3ff2, #7b5cff);
+  color: #fff;
+}
+
+.promo-content {
+  padding: 30px;
+}
+
+/* ===== TESTIMONIAL ===== */
+.testimonial {
+  padding: 90px;
+  background: #fff;
+}
+
+.test-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.test-image img {
+  width: 340px;
+  border-radius: 50%;
+  background: #eaf1ff;
+}
+
+.test-content h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.test-content span {
+  color: #ff9800;
+}
+
+.test-users img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.arrows button {
+  margin-top: 20px;
+  padding: 10px 14px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  background: #0b5cff;
+  color: #fff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.btn.light {
+  background: #fff;
+  color: #000;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #fff;
+}
+.download-app {
+  padding: 90px 0;
+  background: #0b5cff;
+}
+
+.download-container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0b5cff;
+  border-radius: 22px;
+  padding: 80px;
+  color: #fff;
+}
+
+/* LEFT */
+.download-left {
+  max-width: 520px;
+}
+
+.tag {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.download-left h2 {
+  font-size: 44px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.download-left h2 span {
+  color: #ff9800;
+  position: relative;
+}
+
+.download-left p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 35px;
+}
+
+/* STORE BUTTONS */
+.store-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.store-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+.store-btn span {
+  font-size: 24px;
+}
+
+.store-btn small {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.store-btn strong {
+  font-size: 15px;
+}
+
+.apple {
+  background: #ff9800;
+}
+
+.google {
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+/* RIGHT */
+.download-right {
+  position: relative;
+}
+
+.phone {
+  width: 300px;
+  z-index: 1;
+  position: relative;
+}
+
+.user {
+  position: absolute;
+  right: -60px;
+  bottom: -20px;
+  width: 240px;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 30px;
+  left: -40px;
+  background: #fff;
+  color: #000;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+.blog-header {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* BADGE */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0b5cff;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+/* HEADING */
+.blog-header h2 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #0a2540;
+  margin-bottom: 22px;
+}
+
+.blog-header h2 span {
+  color: #ff9800;
+  position: relative;
+}
+
+/* underline effect */
+.blog-header h2 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 4px;
+  background: #ff9800;
+  border-radius: 3px;
+}
+
+/* PARAGRAPH */
+.blog-header p {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: auto;
+}
+.blog-section {
+  padding: 80px 40px;
+}
+
+/* GRID */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* CARD */
+.blog-card {
+  border: 1px solid #e6efff;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+.image-box {
+  position: relative;
+}
+
+.image-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* TAG */
+.tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #ffffff;
+  color: #0b5cff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* CONTENT */
+.content {
+  padding: 22px;
+}
+
+/* META */
+.meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+/* TITLE */
+.content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0a2540;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+/* LINK */
+.content a {
+  color: #0b5cff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.content a:hover {
+  text-decoration: underline;
+}
+.partners {
+  background: #fff;
+  padding: 60px 80px;
+}
+
+.partners-header .badge {
+  color: #2b6cff;
+  font-weight: 600;
+}
+
+.partners-header h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.partners-header h2 span {
+  color: #ff9f0d;
+}
+
+.partners-logos {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: linear-gradient(135deg, #041c4a, #072d7a);
+  color: #fff;
+  padding: 70px 80px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+
+.footer-box h3.logo {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.footer-box h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.footer-box p {
+  color: #cfd8ff;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.footer-box ul li {
+  list-style: none;
+  margin-bottom: 12px;
+  color: #cfd8ff;
+  cursor: pointer;
+}
+
+.footer-box ul li:hover {
+  color: #fff;
+}
+
+/* Social */
+.social {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social a {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.1);
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #fff;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  margin: 15px 0;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px 0 0 8px;
+  border: none;
+}
+
+.newsletter button {
+  background: #2b6cff;
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.checkbox {
+  font-size: 14px;
+  color: #cfd8ff;
+}
+
+.checkbox a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  margin-top: 60px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  color: #cfd8ff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <nav class="navbar">
+        <div class="logo">🎓 Codemy</div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Pages</li>
+            <li>Courses</li>
+            <li>Event</li>
+            <li>Shop</li>
+            <li>Blog</li>
+            <li>Contact</li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="btn-outline">Login</button>
+            <button class="btn-primary">Register</button>
+        </div>
+    </nav>
+    <div class="hero-content">
+        <div class="hero-left">
+            <span class="badge">💡 The Leader in Online Learning</span>
+
+            <h1>
+                Welcome To Your Online <br>
+                Codemy <span>January</span>
+            </h1>
+
+            <p>
+                Codemy is a reliable platform for Online Courses,
+                University, College, School.
+            </p>
+            <div class="search-box">
+                <select4>
+                    <option>Category</option>
+                    <option>Design</option>
+                    <option>Development</option>
+                </select4>
+                <input type="text" placeholder="Find Your Course">
+                <button style="margin-left: 470px;">Search</button>
+            </div>
+            <div class="info-cards">
+                <div class="card">
+                    👍
+                    <h3>300+</h3>
+                    <p>Top Teachers</p>
+                </div>
+
+                <div class="card active">
+                    <img src="images/user1.jpg" alt="">
+                    <h4>English</h4>
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <div class="card active">
+                    <img src="images/user2.jpg" alt="">
+                    <h4>UI/UX Design</h4>
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <div class="card active">
+                    <img src="images/user3.jpg" alt="">
+                    <h4>Development</h4>
+                    ⭐⭐⭐⭐⭐
+                </div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="image copy 120.png" alt="Teacher">
+            <div class="floating-badge">
+                👥 10K+ <br>
+                <small>Active Student</small>
+            </div>
+        </div>
+    </div>
+</header>
+<section class="courses">
+  <div class="courses-header">
+    <div>
+      <small>💡 Top Popular Course</small>
+      <h2>Most Popular <span>Courses</span></h2>
+    </div>
+    <button class="btn">View All Courses →</button>
+  </div>
+
+  <div class="course-grid">
+    <div class="course-card">
+      <img src="image copy 104.png" alt="">
+      <div class="course-content">
+        <span class="tag">Graphics</span>
+        <span class="price free">Free</span>
+        <h3>Adobe Illustrator CC Essentials Online Course</h3>
+        <p>👥 199 Students &nbsp; 📘 15 Lessons</p>
+        <div class="author">
+          <img2 src="image copy 32.png">
+          <span>Marvin McKinney</span>
+          ⭐⭐⭐⭐⭐
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="image copy 76.png" alt="">
+      <div class="course-content">
+        <span class="tag">Business</span>
+        <span class="price">$29.00</span>
+        <h3>Financial Analyst Training Investing Course</h3>
+        <p>👥 180 Students &nbsp; 📘 10 Lessons</p>
+        <div class="author">
+          <img3 src="images/user2.jpg">
+          <span>Devon Lane</span>
+          ⭐⭐⭐⭐⭐
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="image copy 18.png" alt="">
+      <div class="course-content">
+        <span class="tag">Business</span>
+        <span class="price">$29.00</span>
+        <h3>Financial Analyst Training Investing Course</h3>
+        <p>👥 180 Students &nbsp; 📘 10 Lessons</p>
+        <div class="author">
+          <img4 src="images/user2.jpg">
+          <span>Devon Lane</span>
+          ⭐⭐⭐⭐⭐
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="image copy 46.png" alt="">
+      <div class="course-content">
+        <span class="tag">Science</span>
+        <span class="price">$59.00</span>
+        <h3>Everything You Need for Math Success</h3>
+        <p>👥 169 Students &nbsp; 📘 12 Lessons</p>
+        <div class="author">
+          <img5 src="images/user3.jpg">
+          <span>Darrell Steward</span>
+          ⭐⭐⭐⭐⭐
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="about">
+  <div class="about-container">
+
+    <div class="about-images">
+      <img6 class="main-img" src="image copy 45.png">
+      <div class="student-badge">👥 6,570+<br><small>Active Student</small></div>
+      <img7 class="small-img" src="image copy 56.png">
+    </div>
+
+    <div class="about-content">
+      <small>💡 About Company</small>
+      <h2>Education Instructors Play<br>Crucial Role in <span>Shaping</span></h2>
+      <p>
+        There are many variations of passages of lorem ipsum available but
+        the majority have suffered alteration in some form.
+      </p>
+
+      <ul>
+        <li>✔ Flexible Course Plan</li>
+        <li>✔ 24/7 Online Support</li>
+        <li>✔ Expert Mentors</li>
+      </ul>
+
+      <div class="about-footer">
+        <button class="btn orange">Find Our Course →</button>
+        <div class="ceo">
+          <img3 src="image copy 91.png">
+          <div>
+            <strong>Cameron Williamson</strong>
+            <small>CEO, Codemy Online</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="instructor-section">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="tag"></span>
+      <h2>Our Courses <span>Instructor</span></h2>
+      <p>
+        Available but the majority have suffered alteration in some form by
+        injected humor or which don't look even slightly
+      </p>
+    </div>
+
+    <div class="instructor-grid">
+
+      <div class="instructor-card">
+        <div class="img-box yellow">
+          <img src="image copy 67.png" alt="">
+          <span class="share">🔗</span>
+        </div>
+        <h3>Theresa Webb</h3>
+        <small>WordPress Expert</small>
+      </div>
+
+      <div class="instructor-card">
+        <div class="img-box gray">
+          <img src="image copy 96.png" alt="">
+          <span class="share">🔗</span>
+        </div>
+        <h3>Courtney Henry</h3>
+        <small>Graphic Designer</small>
+      </div>
+
+      <div class="instructor-card">
+        <div class="img-box gray">
+          <img src="image copy 72.png" alt="">
+          <span class="share">🔗</span>
+        </div>
+        <h3>Courtney Henry</h3>
+        <small>Graphic Designer</small>
+      </div>
+
+      <div class="instructor-card">
+        <div class="img-box purple">
+          <img src="image copy 100.png" alt="">
+          <span class="share">🔗</span>
+        </div>
+        <h3>Savannah Nguyen</h3>
+        <small>UI/UX Designer</small>
+      </div>
+
+    </div>
+
+    <div class="bottom-bar">
+      <div class="arrows">
+        <button>←</button>
+        <button>→</button>
+      </div>
+      <button class="btn">View All Courses →</button>
+    </div>
+
+  </div>
+</section>
+<section class="categories">
+  <div class="cat-container">
+
+    <div class="cat-left">
+      <span class="tag"></span>
+      <h2>Top Categories In <span>Codemy</span></h2>
+      <p>
+        There are many variations of passages of lorem ipsum
+        available but majority have suffered alteration.
+      </p>
+      <button class="btn">Find Our Course →</button>
+    </div>
+
+    <div class="cat-right">
+      <div class="cat-box">
+        <h4>💻 Web Development</h4>
+        <small>06 Courses</small>
+      </div>
+      <div class="cat-box">
+        <h4>🖥 Web Development</h4>
+        <small>06 Courses</small>
+      </div>
+      <div class="cat-box">
+        <h4>📈 Digital Marketing</h4>
+        <small>05 Courses</small>
+      </div>
+      <div class="cat-box">
+        <h4>🎥 3D Animation</h4>
+        <small>07 Courses</small>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="promo">
+  <div class="promo-container">
+
+    <div class="promo-card orange">
+      <img7 src="image copy 63.png">
+      <div class="promo-content">
+        <small></small>
+        <h3>Finalize Your Enrollment</h3>
+        <p>
+          Codemy is a reliable platform that matches parents
+          Perfect for Online Courses.
+        </p>
+        <button class="btn light">Find Our Course →</button>
+      </div>
+    </div>
+
+    <div class="promo-card purple">
+      <img8 src="image copy 98.png">
+      <div class="promo-content">
+        <small></small>
+        <h3>Checkout & Start Learning</h3>
+        <p>
+          Codemy is a reliable platform that matches parents
+          Perfect for Online Courses.
+        </p>
+        <button class="btn outline">Find Our Course →</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="testimonial">
+  <div class="test-container">
+
+    <div class="test-image">
+      <img9 src="image copy 19.png">
+    </div>
+
+    <div class="test-content">
+      <span class="tag"></span>
+      <h2>Real Experiences Real <span>Results</span></h2>
+      <p>
+        Available but the majority have suffered alteration in some form
+        by injected humor or randomized words which don't look even
+        slightly believable.
+      </p>
+
+      <div class="test-users">
+        <img10 src="image copy 82.png">
+        <img11 src="image copy 81.png">
+      </div>
+
+      <div class="arrows">
+        <button>←</button>
+        <button>→</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="download-app">
+  <div class="download-container">
+    <div class="download-left">
+      <span class="tag"></span>
+
+      <h2>
+        Top Categories In <br>
+        <span>Codemy</span>
+      </h2>
+
+      <p>
+        There are many variations of passages of lorem ipsum available
+        but majority have suffered alteration in some form.
+      </p>
+
+      <div class="store-buttons">
+        <a href="#" class="store-btn apple">
+          <span></span>
+          <div>
+            <small>Get it on</small>
+            <strong>App Store</strong>
+          </div>
+        </a>
+
+        <a href="#" class="store-btn google">
+          <span>▶</span>
+          <div>
+            <small>Get it on</small>
+            <strong>Google Play</strong>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="download-right">
+      <img class="phone" src="image copy 12.png" alt="App Screen">
+      <div class="rating-badge">
+        ⭐ 5 Stars <br>
+        <small>Read Our Success Stories</small>
+      </div>
+      <img class="user" src="image copy 81.png" alt="User">
+    </div>
+
+  </div>
+</section>
+<section class="blog-header">
+  <div class="container">
+
+    <div class="badge">
+      💡 <span>Blog & News</span>
+    </div>
+
+    <h2>
+      Smart Learning <span>Blog</span>
+    </h2>
+
+    <p>
+      Available but the majority have suffered alteration in some form by
+      injected humor or which don't look even slightly
+    </p>
+
+  </div>
+</section>
+<section class="blog-section">
+  <div class="blog-grid">
+    <div class="blog-card">
+      <div class="image-box">
+        <span class="tag">Online</span>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="">
+      </div>
+
+      <div class="content">
+        <div class="meta">
+          💬 0 Comment &nbsp;&nbsp; 📅 September 10, 2024
+        </div>
+
+        <h3>How to Make the Most of Online Courses</h3>
+        <a href="#">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="image-box">
+        <span class="tag"></span>
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="">
+      </div>
+
+      <div class="content">
+        <div class="meta">
+          💬 0 Comment &nbsp;&nbsp; 📅 September 10, 2024
+        </div>
+
+        <h3>Balancing Work, Life, and Online Education</h3>
+        <a href="#">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="image-box">
+        <span class="tag">Business</span>
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136" alt="">
+      </div>
+
+      <div class="content">
+        <div class="meta">
+          💬 0 Comment &nbsp;&nbsp; 📅 September 10, 2024
+        </div>
+
+        <h3>The Future of Education Trends & Innovations</h3>
+        <a href="#">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="image-box">
+        <span class="tag">Education</span>
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0" alt="">
+      </div>
+
+      <div class="content">
+        <div class="meta">
+          💬 0 Comment &nbsp;&nbsp; 📅 September 10, 2024
+        </div>
+
+        <h3>Financial Analyst Training Investing Course</h3>
+        <a href="#">Read More →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="partners">
+  <div class="partners-header">
+    <span class="badge">💡 Codemy Partners</span>
+    <h2>Our Trusted <span>Partner</span></h2>
+  </div>
+
+  <div class="partners-logos">
+    <img src="https://via.placeholder.com/120x70" alt="">
+    <img src="https://via.placeholder.com/120x70" alt="">
+    <img src="https://via.placeholder.com/120x70" alt="">
+    <img src="https://via.placeholder.com/120x70" alt="">
+    <img src="https://via.placeholder.com/120x70" alt="">
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-box">
+      <h3 class="logo">Codemy</h3>
+      <p>
+        Available, but the majority have suffered alteration in some form,
+        by injected humour, or randomised words.
+      </p>
+
+      <div class="social">
+        <a1 href="#"><i class="fab fa-facebook-f"></i></a1>
+        <a2 href="#"><i class="fab fa-twitter"></i></a2>
+        <a3 href="#"><i class="fab fa-instagram"></i></a3>
+      </div>
+    </div>
+    <div class="footer-box">
+      <h4>Quick Link</h4>
+      <ul>
+        <li>» About Codemy</li>
+        <li>» Our Courses</li>
+        <li>» Instructor</li>
+        <li>» Contact Us</li>
+      </ul>
+    </div>
+    <div class="footer-box">
+      <h4>Need Help?</h4>
+      <p><i class="fa-regular fa-envelope"></i> example@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +2086-6665-08112</p>
+      <p><i class="fa-solid fa-location-dot"></i> 6391 Elgin, Celina, USA</p>
+    </div>
+    <div class="footer-box">
+      <h4>Newsletter</h4>
+      <p>Sign up to searing weekly newsletter to get the latest updates.</p>
+
+      <div class="newsletter">
+        <input type="email" placeholder="Your email address">
+        <button2><i class="fa-solid fa-arrow-right"></i></button2>
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox">
+        I agree to the <a href="#">Privacy Policy</a>
+      </label>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© Yoursitename 2025 | All Rights Reserved</p>
+    <div>
+      <a href="#">Terms & Condition</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
